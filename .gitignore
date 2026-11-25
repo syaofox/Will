@@ -9,3 +9,7 @@
 *.log
 .DS_Store
 Thumbs.db
+
+# 从客户端提取的原始数据（不随仓库分发）
+tools/base-data/
+__pycache__/
