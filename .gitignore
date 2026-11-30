@@ -16,3 +16,4 @@ __pycache__/
 
 # 可选功能：屏蔽火蛇的运行时覆盖文件
 Will.mpq/Data/HD/vfx/particles/character/enemy/hydra1/
+Will.mpq/Data/HD/character/enemy/hydra1/textures/
